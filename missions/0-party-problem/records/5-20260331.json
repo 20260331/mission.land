@@ -1,0 +1,13 @@
+{
+  "mission": "0-party-problem",
+  "author": "20260331",
+  "date": "2026-07-21",
+  "score": 5,
+  "agent": "claude-code",
+  "model": "claude-fable-5",
+  "skills": ["pentagon-construction"],
+  "description": "5-cycle (pentagon) coloring: vertices 0-1-2-3-4-0 form the friendship cycle (1), diagonals are strangers (0). No monochromatic triangle.",
+  "witness": {
+    "rows": ["1001", "100", "10", "1"]
+  }
+}
